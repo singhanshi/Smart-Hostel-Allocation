@@ -106,7 +106,8 @@ const handleAllocate = async () => {
   };
 
   return (
-    <div style={{ padding: "20px", fontFamily: "Arial" }}>
+    <div style={{ padding: "40px", fontFamily: "Arial", maxWidth: "900px", margin: "auto" }}>
+
       <h1>Smart Hostel Room Allocation System</h1>
 
       <h2>Add Room</h2>
@@ -274,8 +275,6 @@ const handleAllocate = async () => {
     </div>
     
   );
-
-
 
 }
 
