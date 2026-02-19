@@ -1,0 +1,13 @@
+.car {
+  position: absolute;
+  font-size: 32px;
+  transition: left 0.15s ease-out;
+}
+
+.car1 {
+  top: 50px;
+}
+
+.car2 {
+  top: 120px;
+}

@@ -1,0 +1,19 @@
+.game {
+  text-align: center;
+  background: #f4a460;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.game h1 {
+  margin-bottom: 20px;
+}
+
+.winner {
+  margin-top: 20px;
+}
+
+.winner button {
+  padding: 10px 20px;
+  font-size: 16px;
+}
